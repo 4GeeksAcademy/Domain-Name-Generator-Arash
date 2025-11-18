@@ -15,10 +15,10 @@ function generateDomains() {
 
           if (n.endsWith(ext.slice(1))) {
             domain = p + a + n.slice(0, -ext.length + 1) + ext;
-            domainList.innerHTML += `<li class="list-group-item bg-warning fw-bold">${domain}</li>`;
+            domainList.innerHTML += `<li class="list-group-item bg-warning fw-bold"> ${domain} </li>`;
           } else {
             domain = p + a + n + ext;
-            domainList.innerHTML += `<li class="list-group-item">${domain}</li>`;
+            domainList.innerHTML += `<li class="list-group-item"> ${domain} </li>`;
           }
         }
       }
